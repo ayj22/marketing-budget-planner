@@ -1,0 +1,82 @@
+[data-testid="stHeader"] {background: transparent;}
+[data-testid="stMainBlockContainer"] {padding-top: 2.6rem; padding-bottom: 4rem; max-width: 1240px;}
+
+/* Page title */
+.head {background: #ff4a1c; border-radius: 16px; padding: 24px 32px 20px; margin: 0 0 4px;}
+.head h1 {font-family: "Sofia Sans Condensed", "Arial Narrow", sans-serif; font-weight: 800; font-size: 2.9rem; line-height: 1.02; margin: 0 0 6px; padding: 0; color: #160a06;}
+.head p {margin: 0; font-size: 1.05rem; line-height: 1.45; max-width: 86ch; color: #160a06; text-wrap: pretty;} .head p + p {margin-top: 6px;}
+
+[data-testid="stHeading"] h2 {padding: .35rem 0 .3rem;}
+
+/* Figure cards */
+[data-testid="stMetricValue"] {font-family: "Sofia Sans Condensed", "Arial Narrow", sans-serif; font-weight: 800; color: #c93308;}
+[class*="st-key-figures"] [data-testid="stMetric"] {background: #fff; border-color: #140e0c; height: 100%;}
+[class*="st-key-figures"] [data-testid="stColumn"] > div, [class*="st-key-figures"] [data-testid="stColumn"] [data-testid="stElementContainer"] {height: 100%;}
+[data-testid="stMetricLabel"] [data-testid="stMarkdownContainer"], [data-testid="stMetricLabel"] p, [data-testid="stMetricValue"] p, [data-testid="stMetricDelta"] div, [data-testid="stMetricDelta"] p {white-space: normal; overflow: visible; text-overflow: clip;}
+[data-testid="stMetricLabel"] {align-items: flex-start;} [data-testid="stMetricLabel"] p {font-weight: 600; line-height: 1.3; font-size: .92rem;}
+[data-testid="stMetricDelta"] {background: none; padding: 0; border-radius: 0; font-size: .84rem; line-height: 1.4;} [data-testid="stMetricDelta"] p {color: #5b5552;}
+
+/* The “i” notes: 24 px to touch, 18 px to see */
+[data-testid="stTooltipIcon"] svg {display: none;}
+[data-testid="stTooltipIcon"] button::before, [data-testid="stTooltipIcon"]:not(:has(button))::before, .note summary::before {content: "i"; display: inline-grid; place-items: center; width: 18px; height: 18px;
+  border: 1.5px solid #c93308; border-radius: 50%; background: #fff; color: #c93308; font: italic 700 12px/1 Georgia, "Times New Roman", serif; cursor: pointer;}
+[data-testid="stTooltipIcon"] button {min-width: 24px; min-height: 24px;}
+.note {display: inline-block; vertical-align: middle; margin-left: 4px;} .note summary {list-style: none; font-size: 0; display: inline-grid; place-items: center; width: 24px; height: 24px; cursor: pointer;}
+.note summary::-webkit-details-marker {display: none;} .note[open] {display: block; margin: 6px 0;} .note[open] summary::before {background: #c93308; color: #fff;}
+.note p {margin: 6px 0 0 !important; font-size: .86rem; line-height: 1.4;}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {color: #5b5552; opacity: 1;}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"], [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {color: #d8cfca;}
+
+/* Small pieces drawn as HTML */
+.x {color: #140e0c; font-size: .95rem; line-height: 1.5; overflow-wrap: break-word;} .x p {margin: 0 0 8px;} .x small, .x .soft {color: #5b5552; font-size: .86rem;} .x ul {margin: 0; padding-left: 20px;} .x li {margin: 4px 0;}
+.x .tag {display: inline-block; border-radius: 99px; padding: 2px 10px; font-size: .78rem; font-weight: 700; background: #ece7e4; color: #140e0c; white-space: nowrap;}
+.x .tag.ok {background: #d5efe6; color: #0b5a3f;} .x .tag.warn {background: #fdeae4; color: #a82c08;} .x .tag.bad {background: #140e0c; color: #fff;}
+.x .scroll {overflow-x: auto;} .x table {border-collapse: collapse; width: 100%;}
+.x th {text-align: left; font-size: .8rem; color: #5b5552; font-weight: 600; border-bottom: 2px solid #140e0c; padding: 6px 14px 6px 0; vertical-align: bottom;}
+.x td {border-bottom: 1px solid #e4dfdc; padding: 9px 14px 9px 0; vertical-align: top;} .x td.n, .x th.n {text-align: right; font-variant-numeric: tabular-nums;} .x tr:last-child td {border-bottom: 0;}
+.x h3 {font-family: "Sofia Sans Condensed", "Arial Narrow", sans-serif; font-weight: 800; font-size: 1.45rem; line-height: 1.12; margin: 0 0 6px; padding: 0;} .x h4 {font-size: 1rem; font-weight: 700; margin: 0 0 4px; padding: 0;}
+.x .con {border-left: 5px solid #ff4a1c; padding: 2px 0 2px 12px; margin: 10px 0 0;}
+.x .legend {display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .88rem;} .x .legend i {display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px;}
+
+/* The suggestion: the question on black, the answer on white */
+.x.verdict {border: 2px solid #140e0c; border-radius: 16px; overflow: hidden; display: grid; grid-template-columns: 1fr 1.25fr;}
+.x.verdict > div {padding: 20px 24px;} .x.verdict .side {order: -1; background: #140e0c; color: #fff;} .x.verdict .side dt {color: #d8cfca; font-size: .84rem;}
+.x.verdict h2, .x.verdict .side h3 {font-family: "Sofia Sans Condensed", "Arial Narrow", sans-serif; font-weight: 800; font-size: 1.9rem; line-height: 1.08; margin: 8px 0 10px; padding: 0;} .x.verdict .side h3 {margin-top: 0; color: #fff;}
+.x.verdict .big {font-family: "Sofia Sans Condensed", "Arial Narrow", sans-serif; font-weight: 800; color: #c93308; font-size: 2.3rem; line-height: 1.1;}
+.x.verdict dl {margin: 0; padding: 0;} .x.verdict dd {margin: 0 0 10px; padding: 0;} .x.verdict ul {padding-left: 18px;}
+
+/* The story: four steps from the problem to the decision */
+.x.story {display: grid; gap: 14px;} .x.story > div {display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 16px; border: 1px solid #e4dfdc; border-radius: 14px; padding: 18px 22px;}
+.x.story i {font-style: normal; width: 36px; height: 36px; border-radius: 50%; background: #ff4a1c; color: #160a06; font-weight: 700; display: grid; place-items: center;}
+.x.story h3 {margin-top: 5px;} .x.story p {font-size: 1.04rem; line-height: 1.55; max-width: 74ch;} .x.story .say {margin: 8px 0 0; padding: 10px 16px; border-left: 6px solid #ff4a1c; background: #fff1ec; border-radius: 0 10px 10px 0; font-weight: 600;}
+
+/* Ranges, dots and the path from choice to result */
+.x .range {position: relative; height: 12px; background: #efeae7; border-radius: 6px; min-width: 150px; margin: 6px 0 4px;}
+.x .range i {position: absolute; top: 0; bottom: 0; background: #b9afaa; border-radius: 6px;} .x .range i.on {background: #ff7a4d;}
+.x .range b {position: absolute; top: -3px; width: 3px; height: 18px; background: #140e0c;} .x .range u {position: absolute; top: -4px; height: 20px; border-left: 1px dashed #5b5552;}
+.x .dots {position: relative; display: grid; grid-template-columns: repeat(14, 1fr); align-items: end; border-bottom: 2px solid #140e0c; padding-top: 12px;}
+.x .dots div {display: flex; flex-direction: column; align-items: center; gap: 2px; padding-bottom: 2px;} .x .dots i {width: 15px; height: 15px; border-radius: 50%; background: #8a817d;}
+.x .dots i.on {background: #ff4a1c;} .x .dots u {position: absolute; top: 0; bottom: 0; border-left: 1px dashed #140e0c;} .x .ends {display: flex; justify-content: space-between; margin: 4px 0 8px;}
+.x .flow {display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap;} .x .flow > div {flex: 1 1 130px; background: #f6f3f1; border-radius: 12px; padding: 10px 12px;}
+.x .flow small, .x .flow span {display: block;} .x .flow span {font-weight: 600; margin-top: 4px;} .x .flow .out {background: #ff4a1c;} .x .flow .out small {color: #160a06;}
+
+/* The assistant, the menu row and the foot */
+.st-key-ask button {background: #140e0c; color: #fff; border: 0; font-weight: 700;} .st-key-ask button:hover {background: #3a2e29; color: #fff;}
+[class*="st-key-hint-"] button {min-height: 34px; padding: 3px 12px;} [class*="st-key-hint-"] p {font-size: .86rem;}
+.foot {color: #5b5552; font-size: .84rem; border-top: 1px solid #e4dfdc; padding-top: 12px; margin-top: 28px;}
+[data-testid="stTabs"] [role="tablist"] {border-bottom: 3px solid #140e0c;} button[aria-label^="Scroll tabs"] {min-width: 32px;}
+
+@media (max-width: 1000px) {[class*="st-key-wide-"] > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {flex: 1 1 100%; min-width: 100%;}}
+@media (min-width: 641px) and (max-width: 1000px) {[class*="st-key-figures"] [data-testid="stColumn"] {flex: 1 1 30%; min-width: 30%;}}
+@media (max-width: 760px) {
+  .head h1 {font-size: 2.2rem;} .head p {font-size: .98rem;} [data-testid="stMainBlockContainer"] {padding-left: 1rem; padding-right: 1rem;}
+  .x.verdict {grid-template-columns: 1fr;} .x.verdict h2, .x.verdict .side h3 {font-size: 1.6rem;} .head {padding: 20px;} .x.story > div {padding: 14px; gap: 4px 12px;}
+  .x.stack table, .x.stack tbody, .x.stack tr, .x.stack td {display: block; width: 100%;} .x.stack tr:first-child {display: none;} .x.stack td:empty {display: none;}
+  .x.stack tr {border-bottom: 1px solid #cfc7c3; padding: 10px 0;} .x.stack td {border: 0; padding: 2px 0; text-align: left !important;}
+  .x.stack td[data-label]::before {content: attr(data-label); color: #5b5552; font-size: .84rem; margin-right: 6px;}
+}
+.quote {border: 1px solid var(--line, #ddd6d2); border-radius: 10px; padding: 12px 16px; margin: 0 0 10px; max-height: 260px; overflow: auto;}
+.quote small {color: #5b5552;} .quote p {margin: 6px 0 0;} .quote mark {background: #ffe1d6; color: inherit; padding: 1px 3px; border-radius: 3px;}
+/* a question on a button is read whole, never cut off */
+[class*="st-key-first-"] button, [class*="st-key-near-"] button, .st-key-follow button { height: auto; min-height: 2.5rem; text-align: left; }
+[class*="st-key-first-"] button p, [class*="st-key-near-"] button p, .st-key-follow button p { white-space: normal; overflow: visible; text-overflow: clip; }

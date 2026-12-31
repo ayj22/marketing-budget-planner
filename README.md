@@ -1,6 +1,6 @@
 # Marketing Budget Planner
 
-[Open the live app](https://ayj22-marketing-budget-planner.streamlit.app) · [Read its story](https://ayj22.github.io/northgate-portfolio/budget.html)
+[Open the live app](https://ayj22-marketing-budget-planner.streamlit.app/?embed=true) · [Read its story](https://ayj22.github.io/northgate-portfolio/budget.html)
 
 **Which marketing spend earns its money, and what should move?**
 
